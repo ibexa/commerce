@@ -19,46 +19,9 @@ on:
     pull_request: ~
 
 jobs:
-    regression-commerce-setup1:
-        name: "PHP 7.4/Node 20/PostgreSQL 18.0/Varnish/Redis 7.2/Multirepository"
-        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
-        with:
-            project-edition: "commerce"
-            project-version: ${{ github.event.inputs.project-version }}
-            test-suite: "--profile=regression --suite=commerce"
-            test-setup-phase-1: "--profile=regression --suite=setup-commerce --tags=~@part2 --mode=standard"
-            test-setup-phase-2: "--profile=regression --suite=setup-commerce --tags=@part2 --mode=standard"
-            setup: "doc/docker/base-dev.yml:doc/docker/db-postgresql18.yml:doc/docker/varnish.yml:doc/docker/redis7.2.yml:doc/docker/selenium.yml"
-            send-success-notification: ${{ github.event.inputs.send-success-notification != 'false' }}
-            job-count: 4
-            multirepository: true
-            php-image: "ghcr.io/ibexa/docker/php:7.4-node20"
-            timeout: 120
-            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
-            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
-        secrets: inherit
-    regression-commerce-setup2:
-        name: "PHP 8.0/Node 20/MariaDB 11.4/Compatibility layer/Elastic 8/Valkey latest"
-        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
-        with:
-            project-edition: "commerce"
-            project-version: ${{ github.event.inputs.project-version }}
-            test-suite: "--profile=regression --suite=commerce"
-            test-setup-phase-1: "--profile=regression --suite=setup-commerce --tags=~@part2 --mode=standard"
-            test-setup-phase-2: "--profile=regression --suite=setup-commerce --tags=@part2 --mode=standard"
-            setup: "doc/docker/base-dev.yml:doc/docker/db-mariadb11.4.yml:doc/docker/elastic8.yml:doc/docker/valkey-latest.yml:doc/docker/selenium.yml"
-            send-success-notification: ${{ github.event.inputs.send-success-notification != 'false' }}
-            use-compatibility-layer: true
-            job-count: 4
-            multirepository: true
-            php-image: "ghcr.io/ibexa/docker/php:8.0-node20"
-            timeout: 120
-            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
-            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
-        secrets: inherit
-    regression-commerce-setup3:
-        name: "PHP 8.4/Node 22/MySQL 8.4/Multirepository/Solr 8/Redis latest"
-        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
+    regression-commerce-a-3jobs-1process:
+        name: "A: 3 jobs x 1 process / PHP 8.4/Node 22/MySQL 8.4/Multirepository/Solr 8/Redis latest"
+        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@ibx-12907-behat-processes
         with:
             project-edition: "commerce"
             project-version: ${{ github.event.inputs.project-version }}
@@ -67,7 +30,46 @@ jobs:
             test-setup-phase-2: "--profile=regression --suite=setup-commerce --tags=@part2 --mode=standard"
             setup: "doc/docker/base-dev.yml:doc/docker/db-mysql8.4.yml:doc/docker/solr8.yml:doc/docker/redis-latest.yml:doc/docker/selenium.yml"
             send-success-notification: ${{ github.event.inputs.send-success-notification != 'false' }}
-            job-count: 4
+            job-count: 3
+            behat-process-count: 1
+            multirepository: true
+            php-image: "ghcr.io/ibexa/docker/php:8.4-node22"
+            timeout: 120
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
+        secrets: inherit
+    regression-commerce-b-1job-2processes:
+        name: "B: 1 job x 2 processes / PHP 8.4/Node 22/MySQL 8.4/Multirepository/Solr 8/Redis latest"
+        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@ibx-12907-behat-processes
+        with:
+            project-edition: "commerce"
+            project-version: ${{ github.event.inputs.project-version }}
+            test-suite: "--profile=regression --suite=commerce"
+            test-setup-phase-1: "--profile=regression --suite=setup-commerce --tags=~@part2 --mode=standard"
+            test-setup-phase-2: "--profile=regression --suite=setup-commerce --tags=@part2 --mode=standard"
+            setup: "doc/docker/base-dev.yml:doc/docker/db-mysql8.4.yml:doc/docker/solr8.yml:doc/docker/redis-latest.yml:doc/docker/selenium.yml"
+            send-success-notification: ${{ github.event.inputs.send-success-notification != 'false' }}
+            job-count: 1
+            behat-process-count: 2
+            multirepository: true
+            php-image: "ghcr.io/ibexa/docker/php:8.4-node22"
+            timeout: 240
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
+        secrets: inherit
+    regression-commerce-c-3jobs-2processes:
+        name: "C: 3 jobs x 2 processes / PHP 8.4/Node 22/MySQL 8.4/Multirepository/Solr 8/Redis latest"
+        uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@ibx-12907-behat-processes
+        with:
+            project-edition: "commerce"
+            project-version: ${{ github.event.inputs.project-version }}
+            test-suite: "--profile=regression --suite=commerce"
+            test-setup-phase-1: "--profile=regression --suite=setup-commerce --tags=~@part2 --mode=standard"
+            test-setup-phase-2: "--profile=regression --suite=setup-commerce --tags=@part2 --mode=standard"
+            setup: "doc/docker/base-dev.yml:doc/docker/db-mysql8.4.yml:doc/docker/solr8.yml:doc/docker/redis-latest.yml:doc/docker/selenium.yml"
+            send-success-notification: ${{ github.event.inputs.send-success-notification != 'false' }}
+            job-count: 3
+            behat-process-count: 2
             multirepository: true
             php-image: "ghcr.io/ibexa/docker/php:8.4-node22"
             timeout: 120
