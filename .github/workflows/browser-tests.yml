@@ -34,6 +34,8 @@ jobs:
             multirepository: true
             php-image: 'ghcr.io/ibexa/docker/php:8.5-node24'
             timeout: 120
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
         secrets: inherit
     regression-commerce-setup2:
         name: "PHP 8.5/Node 24/MariaDB 11.4/Elastic 9/Valkey latest"
@@ -50,6 +52,8 @@ jobs:
             multirepository: true
             php-image: 'ghcr.io/ibexa/docker/php:8.5-node24'
             timeout: 120
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
         secrets: inherit
     regression-commerce-setup3:
         name: "PHP 8.5/Node 24/MySQL 8.4/Multirepository/Solr 10/Redis latest"
@@ -66,6 +70,8 @@ jobs:
             multirepository: true
             php-image: 'ghcr.io/ibexa/docker/php:8.5-node24'
             timeout: 120
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
         secrets: inherit
     admin-ui-connector-quable:
         name: "Connector-quable tests/PHP 8.5/Node 24/PostgreSQL 18.0"
@@ -81,4 +87,6 @@ jobs:
             send-success-notification: false
             php-image: 'ghcr.io/ibexa/docker/php:8.5-node24'
             timeout: 120
+            setup-jobs-runner: "blacksmith-2vcpu-ubuntu-2604"
+            browser-tests-runner: "blacksmith-4vcpu-ubuntu-2604"
         secrets: inherit
