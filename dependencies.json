@@ -1,0 +1,17 @@
+{
+    "recipesEndpoint": "",
+    "packages": [
+        {
+            "requirement": "dev-IBX-13264-analytics-links as 6.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/translations-management",
+            "package": "ibexa/translations-management",
+            "shouldBeAddedAsVCS": true
+        },
+        {
+            "requirement": "dev-IBX-13264-filters-initial-value as 6.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/admin-ui-extras",
+            "package": "ibexa/admin-ui-extras",
+            "shouldBeAddedAsVCS": true
+        }
+    ]
+}
