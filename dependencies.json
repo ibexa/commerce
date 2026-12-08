@@ -1,0 +1,17 @@
+{
+    "recipesEndpoint": "",
+    "packages": [
+        {
+            "requirement": "dev-configured-language-codes-contract-6.0 as 6.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/core.git",
+            "package": "ibexa/core",
+            "shouldBeAddedAsVCS": true
+        },
+        {
+            "requirement": "dev-configured-language-codes-contract-6.0 as 6.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/admin-ui.git",
+            "package": "ibexa/admin-ui",
+            "shouldBeAddedAsVCS": true
+        }
+    ]
+}
