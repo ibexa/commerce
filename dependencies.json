@@ -1,0 +1,17 @@
+{
+    "recipesEndpoint": "",
+    "packages": [
+        {
+            "requirement": "dev-IBX-13240-5.0 as 5.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/core-f814d7dc",
+            "package": "ibexa/core",
+            "shouldBeAddedAsVCS": true
+        },
+        {
+            "requirement": "dev-IBX-13240-5.0 as 5.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/rest-a887c03b",
+            "package": "ibexa/rest",
+            "shouldBeAddedAsVCS": true
+        }
+    ]
+}
