@@ -1,65 +1,59 @@
 {
-    "recipesEndpoint": "",
-    "packages": [
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/core-f814d7dc",
-            "package": "ibexa/core",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/rest-a887c03b",
-            "package": "ibexa/rest",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/admin-ui-b7d0fdd4",
-            "package": "ibexa/admin-ui",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/behat-668191c8",
-            "package": "ibexa/behat",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/test-fixtures-8e420f26",
-            "package": "ibexa/test-fixtures",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/version-comparison-219fe847",
-            "package": "ibexa/version-comparison",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/storefront-885b9330",
-            "package": "ibexa/storefront",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/discounts-01fe6bcb",
-            "package": "ibexa/discounts",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/discounts-codes-bb6def7e",
-            "package": "ibexa/discounts-codes",
-            "shouldBeAddedAsVCS": true
-        },
-        {
-            "requirement": "dev-IBX-13240 as 4.6.x-dev",
-            "repositoryUrl": "https://github.com/ibexa/product-catalog-benchmarks-066c334d",
-            "package": "ibexa/product-catalog-benchmarks",
-            "shouldBeAddedAsVCS": true
-        }
-    ]
+  "recipesEndpoint": "",
+  "packages": [
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/core-f814d7dc",
+      "package": "ibexa/core",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/rest-a887c03b",
+      "package": "ibexa/rest",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/admin-ui-b7d0fdd4",
+      "package": "ibexa/admin-ui",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/behat-668191c8",
+      "package": "ibexa/behat",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/test-fixtures-8e420f26",
+      "package": "ibexa/test-fixtures",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/version-comparison-219fe847",
+      "package": "ibexa/version-comparison",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/storefront-885b9330",
+      "package": "ibexa/storefront",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/discounts-01fe6bcb",
+      "package": "ibexa/discounts",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/discounts-codes-bb6def7e",
+      "package": "ibexa/discounts-codes",
+      "shouldBeAddedAsVCS": true
+    }
+  ]
 }
