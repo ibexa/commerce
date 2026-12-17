@@ -27,12 +27,6 @@
     },
     {
       "requirement": "dev-IBX-13240 as 4.6.x-dev",
-      "repositoryUrl": "https://github.com/ibexa/test-fixtures-8e420f26",
-      "package": "ibexa/test-fixtures",
-      "shouldBeAddedAsVCS": true
-    },
-    {
-      "requirement": "dev-IBX-13240 as 4.6.x-dev",
       "repositoryUrl": "https://github.com/ibexa/version-comparison-219fe847",
       "package": "ibexa/version-comparison",
       "shouldBeAddedAsVCS": true
