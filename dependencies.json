@@ -1,0 +1,23 @@
+{
+  "recipesEndpoint": "",
+  "packages": [
+    {
+      "requirement": "dev-IBX-13249-cloud-rce-http-token-invalidation as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/core-f814d7dc",
+      "package": "ibexa/core",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13249-cloud-rce-http-token-invalidation as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/http-cache-d012ab91",
+      "package": "ibexa/http-cache",
+      "shouldBeAddedAsVCS": true
+    },
+    {
+      "requirement": "dev-IBX-13249-cloud-rce-http-token-invalidation as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/post-install-f9f6d137",
+      "package": "ibexa/post-install",
+      "shouldBeAddedAsVCS": true
+    }
+  ]
+}
