@@ -14,8 +14,8 @@
       "shouldBeAddedAsVCS": true
     },
     {
-      "requirement": "dev-IBX-13240 as 4.6.x-dev",
-      "repositoryUrl": "https://github.com/ibexa/admin-ui-b7d0fdd4",
+      "requirement": "dev-ibx-13240 as 4.6.x-dev",
+      "repositoryUrl": "https://github.com/ibexa/admin-ui-24c4741c",
       "package": "ibexa/admin-ui",
       "shouldBeAddedAsVCS": true
     },
