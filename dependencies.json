@@ -12,6 +12,12 @@
             "repositoryUrl": "https://github.com/ibexa/rest-a887c03b",
             "package": "ibexa/rest",
             "shouldBeAddedAsVCS": true
+        },
+        {
+            "requirement": "dev-IBX-13240 as 5.0.x-dev",
+            "repositoryUrl": "https://github.com/ibexa/mcp",
+            "package": "ibexa/mcp",
+            "shouldBeAddedAsVCS": true
         }
     ]
 }
